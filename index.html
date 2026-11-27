@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f47721">
+  <meta name="description" content="كعكة الصمدي — منيو الكعكة العصرونية والطرابلسية والمناقيش.">
+  <title>Ka3kat Alsamadi | كعكة الصمدي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Ka3kat Alsamadi home">
+      <span class="brand-mark">ك</span><span><b>كعكة الصمدي</b><small>KA3KAT ALSAMADI</small></span>
+    </a>
+    <nav><a href="#menu">المنيو</a><a href="#story">حكايتنا</a><a href="#contact">تواصل معنا</a></nav>
+    <button class="cart-button" id="openCart"><span>سلّتي</span><span class="cart-count" id="cartCount">0</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> طازة… وبتشهي من أول نظرة</span>
+        <h1>الطعم الأصيل،<br><em>بروح جديدة.</em></h1>
+        <p>من الكعكة العصرونية والطرابلسية، للمناقيش المحضّرة بحب. اختار اللي بتحبّه وخلي يومك أطيب.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#menu">اكتشف المنيو <span>←</span></a><a class="text-link" href="#story">قصتنا <span>↗</span></a></div>
+        <div class="hero-stats"><div><b>طازة يومياً</b><small>تحضير بكل حب</small></div><div><b>نكهات بتحبها</b><small>خيارات متنوعة</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-image"><img src="assets/asroniyeh.jpg" alt="منيو الكعكة العصرونية"></div>
+        <div class="floating-note"><span>✦</span><div><b>لقمة بتفرّح</b><small>نكهة من القلب</small></div></div>
+        <div class="round-stamp">FRESH<br> & TASTY</div>
+      </div>
+    </section>
+
+    <section class="ticker"><div>كعكة العصرونية <b>✳</b> كعكة طرابلسية <b>✳</b> مناقيش مشروحين <b>✳</b> طازة كل يوم <b>✳</b> كعكة العصرونية <b>✳</b> كعكة طرابلسية <b>✳</b></div></section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><span class="eyebrow">اختار على ذوقك</span><h2>منيو <em>الصمدي</em></h2></div><p>كل صنف إله نكهته… وإنت عليك تختار.</p></div>
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-category="all">الكل</button>
+        <button class="tab" data-category="asroniyeh">العصرونية</button>
+        <button class="tab" data-category="tripoliyeh">الطرابلسية</button>
+        <button class="tab" data-category="manakish">المناقيش</button>
+      </div>
+      <div class="menu-tools"><label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="دوّر على صنف بتحبّه..."></label><span class="results" id="resultsCount"></span></div>
+      <div class="feature-cards">
+        <article class="feature-card orange" data-jump="asroniyeh"><img src="assets/asroniyeh.jpg" alt="كعكة العصرونية"><div><small>الطعم اللي منعرفه</small><h3>العصرونية</h3><span>اكتشف الأصناف ↗</span></div></article>
+        <article class="feature-card red" data-jump="tripoliyeh"><img src="assets/tripoliyeh.jpg" alt="كعكة طرابلسية"><div><small>من قلب طرابلس</small><h3>الطرابلسية</h3><span>اكتشف الأصناف ↗</span></div></article>
+        <article class="feature-card dark" data-jump="manakish"><img src="assets/manakish.jpg" alt="مناقيش مشروحين"><div><small>ريحة الفرن</small><h3>مناقيش مشروحين</h3><span>اكتشف الأصناف ↗</span></div></article>
+      </div>
+      <div id="menuGroups" class="menu-groups"></div>
+      <div class="menu-footnote">الأسعار بالليرة اللبنانية • قد تختلف الأسعار عند تحديث المنيو.</div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-art"><div class="story-disc">صنع<br>بحب <span>✳</span></div><img src="assets/manakish.jpg" alt="مناقيش من كعكة الصمدي"></div>
+      <div class="story-copy"><span class="eyebrow">حكاية طعم</span><h2>مش بس أكلة…<br><em>مزاج حلو.</em></h2><p>في كعكة الصمدي، منحب التفاصيل الصغيرة: عجينة طيبة، مكونات بتشهي، وطعم بيرجعك تطلب كمان. تصفّح المنيو واختار وجبتك المفضّلة.</p><a class="primary-btn" href="#menu">شوف كل الأصناف <span>←</span></a></div>
+    </section>
+    <section class="contact-section" id="contact"><div><span class="eyebrow">خلّينا على تواصل</span><h2>جاهز لطلبك؟</h2><p>اختار أصنافك من المنيو، وجمّع طلبك بسلّة واحدة.</p></div><button class="primary-btn" id="contactCart">افتح السلّة <span>←</span></button></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">ك</span><span><b>كعكة الصمدي</b><small>KA3KAT ALSAMADI</small></span></a><small>© <span id="year"></span> Ka3kat Alsamadi. جميع الحقوق محفوظة.</small><a href="#home" class="backtop">فوق ↑</a></footer>
+
+  <div class="drawer-backdrop" id="backdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة الطلب" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow">طلبك اللذيذ</span><h2>سلّة المشتريات</h2></div><button class="close-cart" id="closeCart" aria-label="إغلاق">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">سلّتك بعدها فاضية 🍽️<small>ضيف الأصناف اللي بتحبّها من المنيو.</small></div></div>
+    <div class="cart-bottom"><div class="total-line"><span>المجموع</span><b id="cartTotal">0 ل.ل</b></div><label class="customer-field">اسمك<input id="customerName" placeholder="اكتب اسمك"></label><label class="customer-field">ملاحظات للطلب<textarea id="customerNote" rows="2" placeholder="مثلاً: بدون بصل..."></textarea></label><button class="primary-btn checkout" id="checkout">إرسال الطلب عبر واتساب <span>↗</span></button><small class="checkout-hint" id="checkoutHint">أضف رقم واتساب المتجر داخل ملف config.js لتفعيل الطلب المباشر.</small></div>
+  </aside>
+
+  <div class="product-modal-backdrop" id="productBackdrop"></div>
+  <section class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <button class="product-modal-close" id="productModalClose" aria-label="إغلاق">×</button>
+    <span class="eyebrow">خلّي طلبك على ذوقك</span>
+    <h2 id="productModalTitle">تفاصيل الصنف</h2>
+    <p class="product-modal-category" id="productModalCategory"></p>
+    <div class="product-modal-price" id="productModalPrice"></div>
+    <label class="customer-field">إضافات أو ملاحظات خاصة
+      <textarea id="productOptions" rows="3" placeholder="مثلاً: زيادة جبنة، بدون بصل، تحمير زيادة..."></textarea>
+    </label>
+    <div class="modal-quantity"><span>الكمية</span><div class="qty"><button id="modalMinus">−</button><b id="modalQty">1</b><button id="modalPlus">+</button></div></div>
+    <button class="primary-btn checkout" id="confirmProduct">أضف إلى السلّة <span>＋</span></button>
+  </section>
+
+  <div class="toast" id="toast">انضاف على السلّة ✓</div>
+  <script src="config.js"></script><script src="app.js"></script><script type="module" src="firebase-bridge.js"></script>
+</body>
+</html>
